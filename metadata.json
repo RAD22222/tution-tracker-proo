@@ -1,0 +1,5 @@
+{
+  "name": "TuitionPay Pro",
+  "description": "A mobile-first tuition management app for tutors to track sessions, calculate earnings, and manage student payments efficiently.",
+  "requestFramePermissions": []
+}
